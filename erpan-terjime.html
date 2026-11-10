@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ug" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>«پاكىستان مۇجاھىدلار ئىتتىپاقى» (IMP) نىڭ خەيبەر پاختۇنخۋادىكى ھەربىي ھەرىكەتلىرى، تەشكىلىي قۇرۇلمىسى ۋە مەيدان ھەقىقەتلىرىنى سېلىشتۇرما تەھلىل قىلىش — ئېرپان تەرجىمە قورالى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    @font-face {
+      font-family: 'UKIJ Tuz';
+      src: local('UKIJ Tuz'), local('UKIJ Tuz Tom'), local('UKIJTuz'),
+           url('https://cdn.jsdelivr.net/gh/arzulla/uyghur-fonts@master/fonts/UKIJTuz.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'UKIJ Tuz';
+      src: local('UKIJ Tuz Tom'), local('UKIJTuzTom'), local('UKIJ Tuz'),
+           url('https://cdn.jsdelivr.net/gh/arzulla/uyghur-fonts@master/fonts/UKIJTuzTom.ttf') format('truetype');
+      font-weight: bold;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root[data-theme="light"] {
+      --bg-canvas: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border-hairline: #e2e8f0;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+    }
+
+    :root[data-theme="dark"] {
+      --bg-canvas: #090d16;
+      --bg-surface: #111827;
+      --bg-subtle: #1e293b;
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-hairline: #1e293b;
+      --accent: #38bdf8;
+      --accent-soft: #0c4a6e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      direction: rtl;
+      font-family: 'UKIJ Tuz', 'UKIJ Tuz Tom', 'Microsoft Uighur', 'Alpida Unicode System', 'Noto Naskh Arabic', sans-serif;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 2.15;
+      font-size: 18px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 0.75rem 1.25rem;
+    }
+
+    .top-bar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .theme-btn {
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 0.45rem 1rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border-hairline);
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+      transition: opacity 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    .hero-header {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 0.75rem;
+      padding: 2rem 1.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .meta-line {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .main-title {
+      font-size: clamp(1.65rem, 3.5vw, 2.4rem);
+      line-height: 1.6;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .section-block {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 0.75rem;
+      padding: 2rem 1.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-header {
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 0.85rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .section-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Requirement 3: RTL, justified both sides, first line indented 2 characters */
+    .article-p {
+      direction: rtl;
+      text-align: justify;
+      text-justify: inter-word;
+      text-indent: 2em;
+      margin-bottom: 1.25rem;
+      color: var(--text-secondary);
+      line-height: 2.2;
+    }
+
+    .article-p:last-child {
+      margin-bottom: 0;
+    }
+
+    .article-p.no-indent {
+      text-indent: 0;
+    }
+
+    .study-card {
+      padding: 1.35rem;
+      border: 1px solid var(--border-hairline);
+      border-radius: 0.6rem;
+      background-color: var(--bg-canvas);
+      margin-bottom: 1.25rem;
+    }
+
+    .study-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .study-meta {
+      font-size: 0.82rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .original-quote {
+      padding: 0.75rem 1rem;
+      background-color: var(--bg-subtle);
+      border-radius: 0.4rem;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+      margin-bottom: 0.85rem;
+      line-height: 1.7;
+    }
+
+    .uyghur-quote {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+      direction: rtl;
+      text-align: justify;
+    }
+
+    .quote-note {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      direction: rtl;
+      text-align: justify;
+    }
+
+    .insight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .insight-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .num-index {
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .grid-card {
+      border: 1px solid var(--border-hairline);
+      border-radius: 0.6rem;
+      padding: 1.35rem;
+      background-color: var(--bg-canvas);
+    }
+
+    .card-kicker {
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+      font-weight: 700;
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: var(--text-primary);
+    }
+
+    .diagram-flow {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.5rem;
+    }
+
+    .diagram-node {
+      border: 1px solid var(--border-hairline);
+      border-radius: 0.6rem;
+      padding: 1.25rem;
+      background-color: var(--bg-canvas);
+    }
+
+    .diagram-step-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.4rem;
+      font-size: 0.85rem;
+    }
+
+    .step-badge {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .step-cat {
+      color: var(--text-muted);
+    }
+
+    .diagram-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+      color: var(--text-primary);
+    }
+
+    .diagram-desc {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      text-align: justify;
+    }
+
+    .diagram-arrow {
+      text-align: center;
+      color: var(--accent);
+      font-size: 1.35rem;
+      line-height: 1;
+      padding: 0.15rem 0;
+    }
+
+    .footer {
+      text-align: center;
+      padding-top: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        font-size: 16.5px;
+      }
+      .container {
+        padding: 1.25rem 0.85rem 3rem;
+      }
+      .hero-header,
+      .section-block {
+        padding: 1.35rem 1.1rem;
+      }
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-title">ئېرپان تەرجىمە قورالى</div>
+      <button type="button" class="theme-btn" id="themeToggle" onclick="toggleTheme()">
+        <span id="themeLabel">كېچىلىك ھالەت (Dark)</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-header">
+      <div class="meta-line">ئەسلى تىلى: ئەرەبچە (العربية) · ئوقۇش ۋاقتى: 6 مىنۇت · فونت: UKIJ Tuz</div>
+      <h1 class="main-title">«پاكىستان مۇجاھىدلار ئىتتىپاقى» (IMP) نىڭ خەيبەر پاختۇنخۋادىكى ھەربىي ھەرىكەتلىرى، تەشكىلىي قۇرۇلمىسى ۋە مەيدان ھەقىقەتلىرىنى سېلىشتۇرما تەھلىل قىلىش</h1>
+    </section>
+
+    <!-- 1. سۈپەتلىك ئەدەبىي تەرجىمە -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">01. ماقالىنىڭ تولۇق ئۇيغۇرچە ئەدەبىي تەرجىمىسى</h2>
+        <span class="section-sub">ئابزاس ئوڭ-سول تۈز · بىرىنچى قۇر 2 ھەرپ ئىچىگە كىرگۈزۈلگەن</span>
+      </div>
+      <div class="article-body">
+          <p class="article-p">«پاكىستان مۇجاھىدلار ئىتتىپاقى» (IMP) 2026-يىلى 29- ۋە 30-ئۆكتەبىر كۈنلىرى خەيبەر پاختۇنخۋا ئۆلكىسىدە ئېلىپ بېرىلغان ئىككى قېتىملىق ھەربىي ھەرىكەتنىڭ جاۋابكارلىقىنى ئۆز ئۈستىگە ئالغانلىقىنى جاكارلىدى. پەيشەنبە كۈنى، مەزكۇر تەشكىلاتنىڭ قوراللىق جەڭچىلىرى شىمالىي ۋەزىرىستاننىڭ خىدىرخېل رايونىدىكى بىر ھەربىي تەكشۈرۈش پونكىتىغا مەرگەن بىلەن ھۇجۇم قىلغانلىقىنى ۋە بۇ ھۇجۇمدا بىر ئەسكەرنىڭ ئۆلتۈرۈلگەنلىكىنى ئىلگىرى سۈردى. جۈمە كۈنى بولسا، تەشكىلات بەننۇ ناھىيەسىنىڭ باكاخېل مەندى رايونىدا زىيائۇللاھ ئىسىملىك بىر شەخسنى ئۆلتۈرگەنلىكىنى ئېلان قىلىپ، ئۇنى پاكىستان تېررورلۇققا قارشى تۇرۇش ئىدارىسى (CTD) نىڭ مەسئۇل خادىمى دەپ تونۇشتۇردى.</p>
+          <p class="article-p">ھالبۇكى، بۇ باياناتنى يەرلىك مەنبەلەردىكى خەۋەرلەر بىلەن سېلىشتۇرغاندا مۇھىم بىر پەرق ئوتتۇرىغا چىقىدۇ. پاكىستاندىكى «تاڭ» (Dawn) گېزىتىنىڭ خەۋەر قىلىشىچە، زىيائۇللاھ ئەمەلىيەتتە بەننۇ ناھىيەسىدە ساقچى باشلىقى بولۇپ ئىشلەيدىغان بولۇپ، قوراللىق كىشىلەر ئۇنى كەرەم غەرە رايونىدىن تۇتۇپ كەتكەن ۋە كېيىن ئۇنىڭ جەسىتى تېپىلغان. شۇ كۈنى تېررورلۇققا قارشى تۇرۇش ئىدارىسىدىن ئۆلتۈرۈلگەن خادىم بولسا سادىق زامان ئىسىملىك كىشى بولۇپ، ئۇ شىمالىي ۋەزىرىستاندىكى تېررورلۇققا قارشى تۇرۇش ئىدارىسىدە شوپۇر بولۇپ ئىشلەيتتى؛ ئۇ بىرامشىل چوك رايونىدا ئوققا تۇتۇپ ھۇجۇم نىشانى قىلىنغان. «X» مۇنبىرىدىكى يەرلىك ھېساباتلاردىمۇ زىيائۇللاھنىڭ تۇتۇپ كېتىلىپ ئۆلتۈرۈلگەنلىك خەۋىرى تارقالغان ھەمدە بىخەتەرلىك كۆزىتىش سۇپىلىرىمۇ بۇنى شۇ كۈندىكى ۋەقەلەر قاتارىغا كىرگۈزگەن. شۇڭا، زىيائۇللاھنىڭ تېررورلۇققا قارشى تۇرۇش ئىدارىسىنىڭ مەسئۇلى ئىكەنلىكىنى ئىسپاتلايدىغان ھېچقانداق دەلىل يوق بولۇپ، تەشكىلاتنىڭ باياناتى ياكى بەزى خەۋەرلەر بۇ ئىككى ۋەقەنى ئارىلاشتۇرۇۋەتكەن دەپ قاراشقا بولىدۇ.</p>
+          <p class="article-p">بۇ ھەرىكەتلەرنىڭ ئەھمىيىتىنى چوڭقۇر چۈشىنىش ئۈچۈن، ئالدى بىلەن مەزكۇر تەشكىلاتنىڭ ئۆزىنى تونۇپ چىقىش زۆرۈر. «پاكىستان مۇجاھىدلار ئىتتىپاقى» پاكىستان تالىبانلىرى (TTP) نىڭ يەنە بىر ئىسمى ئەمەس، بەلكى 2025-يىلى 11-ئاپرېل قۇرۇلغانلىقى جاكارلانغان قوراللىق ئىتتىپاق بولۇپ، ئۇ «ھافىز گۈل باھادۇر گۇرۇھى»، «لەشكىرى ئىسلام» ۋە «پاكىستان ئىسلامىي ئىنقىلاب ھەرىكىتى» دىن ئىبارەت ئۈچ تەشكىلاتتىن تەركىب تاپقان. بۇ ئۈچىلا تەشكىلات ئىتتىپاقنى تەستىقلايدىغان رەسمىي بايانات ئېلان قىلغان. مەھمۇدۇلھەسەن بۇ ئىتتىپاقنىڭ باياناتچىلىقىغا تاللانغان بولسا، ئۇنىڭ تاراتقۇ قانىتى «غازىۋاتى ھىند ساداسى» (صدائے غزوات الهند) دەپ ئاتالغان. شىمالىي ۋەزىرىستان ۋە ئۇنىڭ ئەتراپىدىكى رايونلاردىكى ئىلگىرىكى نوپۇزى ۋە جەڭ تەجرىبىسى سەۋەبىدىن، «ھافىز گۈل باھادۇر گۇرۇھى» مەزكۇر ئىتتىپاقنىڭ ئەڭ يادرولۇق تەركىبىي قىسمى ھېسابلىنىدۇ.</p>
+          <p class="article-p">ئۇنىڭ «پاكىستان تالىبانلىرى ھەرىكىتى» بىلەن بولغان مۇناسىۋىتى بولسا، ئۇلارنى پۈتۈنلەي بىر تەشكىلات دېيىشتىن ياكى تامامەن ئايرىم ئىككى تەشكىلات دېيىشتىن كۆپ مۇرەككەپتۇر. تەشكىلىي قۇرۇلما جەھەتتىن ئېيتقاندا، «پاكىستان مۇجاھىدلار ئىتتىپاقى» پاكىستان تالىبانلىرىنىڭ رەسمىي تارمىقى ئەمەس ھەمدە نۇر ۋەلى مەھسۇد باشچىلىقىدىكى مەركىزىي رەھبەرلىككە بويسۇنمايدۇ. چۈنكى «ھافىز گۈل باھادۇر گۇرۇھى» نىڭ ئۆزىگە خاس قوماندانلىق قۇرۇلمىسى ۋە مۇستەقىل كۈنتەرتىپى بار بولۇپ، بەزى ۋەزىرىستان رايونلىرىدا نوپۇز ۋە بايلىق مەنبەلىرى ئۈچۈن پاكىستان تالىبانلىرى بىلەن رىقابەتكىمۇ چۈشكەن. شۇنداقتىمۇ، ئىككى تەرەپنى ئىدىيەۋى ۋە تارىخىي رىشتىلەر باغلاپ تۇرىدۇ؛ ئۇلارغا قاراشلىق قوراللىق گۇرۇپپىلار بىرلەشمە ھەرىكەتلەرنى ئېلىپ بارغان بولغاچقا، ھېچ بولمىغاندا ھازىرغا قەدەر ئۇلارنىڭ مەيداندىكى تورلىرىنى بىر-بىرىدىن كەسكىن ئايرىۋېتىش مۇمكىن ئەمەس.</p>
+          <p class="article-p">بەننۇدىكى يېقىنقى ھەرىكەتلەرنىڭ مۇھىملىقى ئەمەلىي جەڭ مەيدانىدىكى ۋەزىيەتنىڭ كەسكىنلىشىشىدىن كېلىپ چىققان. 13-ئۆكتەبىر كۈنى، پاكىستان دائىرىلىرى ساقچى، تېررورلۇققا قارشى تۇرۇش ئىدارىسى ۋە ئارمىيە بىرلىشىپ ئېلىپ بارغان ھەربىي ھەرىكەتتە، «پاكىستان مۇجاھىدلار ئىتتىپاقى» نىڭ «سەمىن» دېگەن نام بىلەنمۇ تونۇلغان يەرلىك قوماندانى مۇھىب خاننىڭ ئۆلتۈرۈلگەنلىكىنى ئېلان قىلغانىدى. ئارىدىن ئىككى كۈن ئۆتكەندىن كېيىن، مەزكۇر ئىتتىپاق ساقچى ئالاھىدە شۆبىسىنىڭ مەسئۇلى ھەمدە يەرلىك تىنچلىق كومىتېتىنىڭ ئەزاسى رەقىب خاننى ئۆلتۈرگەنلىكىنىڭ جاۋابكارلىقىنى ئۆز ئۈستىگە ئالدى.</p>
+          <p class="article-p">خۇلاسە قىلغاندا، «پاكىستان مۇجاھىدلار ئىتتىپاقى» نى پاكىستان تالىبانلىرىنىڭ يېڭى بىر ئىسمى دەپ قارىماسلىق كېرەك؛ ئۇ ئەمەلىيەتتە «ھافىز گۈل باھادۇر گۇرۇھى» يېتەكچىلىك قىلىدىغان، قەبىلىلەر رايونىدىكى كونا قوراللىق گۇرۇھلارنى ئۆز ئىچىگە ئالغان نىسبىي مۇستەقىل قوراللىق ئىتتىپاقتۇر. بىراق، ئۇ ئىدىيەۋى ۋە مەيدان جەھەتتە پاكىستان تالىبانلىرى بىلەن ئوخشاش ماكاندا ھەرىكەت قىلىدىغان بولغاچقا، ئىككىسى ئوتتۇرىسىدا بەزىدە ھەمكارلىشىش ۋە ماسلىشىش، بەزىدە بولسا توقۇنۇش ۋە تىركىشىش شەكلىدىكى گىرەلىشىش مەۋجۇت. خىدىرخېل ۋە بەننۇدىكى ئىككى قېتىملىق ھەرىكەتنىڭ ئېلان قىلىنىشىنى بولسا، مەزكۇر ئىتتىپاقنىڭ مەيداندىكى مەۋجۇتلۇقىنى ئىسپاتلاش ۋە بىخەتەرلىك ئورگانلىرىغا زەربە بېرىش ئىقتىدارىنى نامايان قىلىش ئۇرۇنۇشى نۇقتىسىدىن چۈشىنىشكە بولىدۇ. شۇنىڭ بىلەن بىر ۋاقىتتا، تەشكىلاتنىڭ ئېلان قىلغان باياناتى بىلەن يەرلىك مەنبەلەر يەتكۈزگەن ئۇچۇرلارنى بىر-بىرىدىن پەرقلەندۈرۈش شەرت؛ چۈنكى زىيائۇللاھنىڭ ئۆلتۈرۈلگەنلىكىنى كۆپلىگەن خەۋەرلەر دەلىللىسىمۇ، ئەمما تەشكىلات باياناتىدا تىلغا ئېلىنغان ئۇنىڭ ۋەزىپە سالاھىيىتى باشقا مەۋجۇت ئۇچۇرلارغا ئۇيغۇن كەلمەيدۇ، شۇنداقلا خىدىرخېلدا بىر ئەسكەرنىڭ ئۆلتۈرۈلگەنلىكى توغرىسىدىكى دەۋامۇ قوشۇمچە دەلىللەشكە موھتاجدۇر.</p>
+      </div>
+    </section>
+
+    <!-- 7. بىر ئۇزۇن ئابزاسلىق خۇلاسە -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">02. پۈتۈن ماقالىنىڭ بىر ئۇزۇن ئابزاسلىق خۇلاسىسى</h2>
+        <span class="section-sub">مەركىزىي ئىدىيە ۋە يادرولۇق مەزمۇن</span>
+      </div>
+      <p class="article-p">مەزكۇر تەھلىلىي ماقالىدە 2025-يىلى ئاپرېلدا «ھافىز گۈل باھادۇر گۇرۇھى»، «لەشكىرى ئىسلام» ۋە «پاكىستان ئىسلامىي ئىنقىلاب ھەرىكىتى» نىڭ بىرلىشىشىدىن شەكىللەنگەن «پاكىستان مۇجاھىدلار ئىتتىپاقى» (IMP) نىڭ 2026-يىلى ئۆكتەبىرنىڭ ئاخىرىدا خەيبەر پاختۇنخۋا ئۆلكىسىنىڭ شىمالىي ۋەزىرىستان ۋە بەننۇ رايونلىرىدا ئېلىپ بارغان قوراللىق ھۇجۇملىرى ئوچۇق مەنبەلىك ئاخبارات تەكشۈرۈش ئۇسۇلى ئارقىلىق چوڭقۇر تەھلىل قىلىنغان بولۇپ، ئاپتور مەزكۇر ئىتتىپاقنىڭ پاكىستان تالىبانلىرى (TTP) غا بېقىنمايدىغان مۇستەقىل رەھبەرلىك قۇرۇلمىسىغا ئىگە ئىكەنلىكىنى، ئەمما ئوخشاش جۇغراپىيەلىك ۋە ئىدىيەۋى مۇھىتتا ھەم رىقابەت ھەم ھەمكارلىق ئىچىدە ھەرىكەت قىلىدىغانلىقىنى، شۇنداقلا تەشكىلات ئۆز تەشۋىقاتىدا نىشان قىلىنغان شەخسلەرنىڭ ۋەزىپە دەرىجىسىنى يۇقىرى كۆتۈرۈپ ياكى ئوخشاش كۈندىكى ئىككى ۋەقەنى ئارىلاشتۇرۇپ خەۋەر تارقاتقانلىقىنى «Dawn» گېزىتى ۋە يەرلىك خەۋپسىزلىك مەنبەلىرى بىلەن سېلىشتۇرۇپ ئېنىق يورۇتۇپ بەرگەن.</p>
+    </section>
+
+    <!-- 8. شەرقىي تۈركىستان مۇستەقىللىقى ئۈچۈن پايدىلىق نۇقتىلار -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">03. شەرقىي تۈركىستان مۇستەقىللىقى ئۈچۈن پايدىلىق ئىستراتېگىيەلىك نۇقتىلار</h2>
+        <span class="section-sub">مىللىي مۇجادىلە ۋە ئەمەلىي تەتبىقلاش نۇقتىلىرى</span>
+      </div>
+      <div>
+
+          <div class="insight-item">
+            <span class="num-index">01.</span>
+            <p class="article-p no-indent">ئىستىخبارات ۋە ئۇچۇر دەلىللەش ئىنتىزامى (OSINT): شەرقىي تۈركىستان تەتقىقاتچىلىرى ۋە تاراتقۇلىرى رايون خەۋپسىزلىكى ياكى قوراللىق گۇرۇھلار ھەققىدە خەۋەر-تەھلىل يازغاندا، بىر تەرەپنىڭ باياناتىغىلا تايانماستىن، يەرلىك مەتبۇئات، ئىجتىمائىي تاراتقۇ ۋە مۇستەقىل كۆزىتىش مەنبەلىرىنى گىرەلەشتۈرۈپ سېلىشتۇرۇش ئارقىلىق ئىلمىي ئىشەنچلىكلىكنى يۇقىرى كۆتۈرۈشى لازىم.</p>
+          </div>
+
+          <div class="insight-item">
+            <span class="num-index">02.</span>
+            <p class="article-p no-indent">جەنۇبىي ۋە مەركىزىي ئاسىيا گېئوسىياسىي ۋەزىيىتىنى توغرا پەرق ئېتىش: شەرقىي تۈركىستانغا قوشنا بولغان پاكىستان-ئافغانىستان چېگرا رايونلىرىدىكى قوراللىق گۇرۇھلارنىڭ ئىسمى، تەشكىلىي قۇرۇلمىسى ۋە ئۆزئارا مۇناسىۋىتىنى (مەسىلەن IMP بىلەن TTP نىڭ پەرقىنى) ئېنىق ئايرىش ئارقىلىق، خىتاينىڭ رايوندىكى بىخەتەرلىك يولى (CPEC) دىئاگراممىسىغا تەسىر كۆرسىتىدىغان ئامىللارنى توغرا مۆلچەرلەش.</p>
+          </div>
+
+          <div class="insight-item">
+            <span class="num-index">03.</span>
+            <p class="article-p no-indent">ئىتتىپاقلىشىش ۋە تەشكىلىي مۇستەقىللىق تەڭپۇڭلۇقى: ئوخشاش مەيداندىكى كۈچلەرنىڭ مەركىزىي بىر تەشكىلاتقا پۈتۈنلەي قوشۇلۇپ كەتمەستىن، ئورتاق نىشان ئۈچۈن مەشغۇلات ئىتتىپاقى قۇرۇش مودېلى ۋە ئۇنىڭدىكى ئىچكى بايلىق رىقابىتىنىڭ خەۋپ-خەتەرلىرىنى تەتقىق قىلىپ، تەشكىلىي ماسلىشىش مېخانىزمىنى مۇكەممەللەشتۈرۈش.</p>
+          </div>
+
+          <div class="insight-item">
+            <span class="num-index">04.</span>
+            <p class="article-p no-indent">تەشۋىقات بىلەن ئەمەلىيەت ئوتتۇرىسىدىكى پەرقنى ساقلاش: مىللىي دەۋا ۋە ئىستراتېگىيەلىك ئۇچۇر تارقىتىشتا ھەرقانداق مەلۇماتنى مۇبالىغىلەشتۈرمەي، پاكىت بىلەن گۇمانلىق نۇقتىلارنى ئوچۇق ئايرىپ بايان قىلىش خەلقئارا دىپلوماتىيە ۋە تەتقىقات سەھنىسىدە ئۇزاق مۇددەتلىك ئىناۋەت تىكلەيدۇ.</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- 6. ئۆگىنىۋېلىشقا تېگىشلىك 3 مۇھىم جۈملە -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">04. ئۆگىنىۋېلىشقا تېگىشلىك 3 مۇھىم جۈملە (تەرجىمىسى بىلەن)</h2>
+        <span class="section-sub">ئەسلى تىلدىكى جۈملە ۋە ئۇيغۇرچە ئەدەبىي يېشىمى</span>
+      </div>
+      <div>
+
+          <div class="study-card">
+            <div class="study-meta">01 · مۇھىم جۈملە ۋە ئىزاھات</div>
+            <div class="original-quote" dir="auto">بيد أن مقارنة هذا الادعاء بتقارير محلية تظهر تفصيلاً مهماً.</div>
+            <div class="uyghur-quote">ھالبۇكى، بۇ باياناتنى يەرلىك مەنبەلەردىكى خەۋەرلەر بىلەن سېلىشتۇرغاندا مۇھىم بىر پەرق ئوتتۇرىغا چىقىدۇ.</div>
+            <div class="quote-note">ئەرەبچە سىياسىي ۋە ئاخبارات تەھلىللىرىدە «بيد أن» (ھالبۇكى / شۇنداقتىمۇ) بىلەن باشلىنىدىغان بۇ جۈملە قۇرۇلمىسى رەسمىي بايانات بىلەن ئەمەلىي پاكىتنى سېلىشتۇرۇپ رەددىيە بېرىشتە ناھايىتى كۆپ قوللىنىلىدۇ.</div>
+          </div>
+
+          <div class="study-card">
+            <div class="study-meta">02 · مۇھىم جۈملە ۋە ئىزاھات</div>
+            <div class="original-quote" dir="auto">أما علاقته بحركة طالبان باكستان، فهي أعقد من القول إنهما تنظيم واحد أو تنظيمان منفصلان بالكلية.</div>
+            <div class="uyghur-quote">ئۇنىڭ «پاكىستان تالىبانلىرى ھەرىكىتى» بىلەن بولغان مۇناسىۋىتى بولسا، ئۇلارنى پۈتۈنلەي بىر تەشكىلات دېيىشتىن ياكى تامامەن ئايرىم ئىككى تەشكىلات دېيىشتىن كۆپ مۇرەككەپتۇر.</div>
+            <div class="quote-note">ئىككى قۇتۇپلۇق ئاددىي ھۆكۈمدىن ساقلىنىپ، مۇرەككەپ سىياسىي مۇناسىۋەتلەرنى ئىلمىي ئىپادىلەشتە ئىشلىتىلىدىغان نادىر تەھلىلىي جۈملە.</div>
+          </div>
+
+          <div class="study-card">
+            <div class="study-meta">03 · مۇھىم جۈملە ۋە ئىزاھات</div>
+            <div class="original-quote" dir="auto">لا بد من الفصل بين ما يعلنه التنظيم وما تنقله مصادر محلية.</div>
+            <div class="uyghur-quote">تەشكىلاتنىڭ ئېلان قىلغان باياناتى بىلەن يەرلىك مەنبەلەر يەتكۈزگەن ئۇچۇرلارنى بىر-بىرىدىن پەرقلەندۈرۈش شەرت.</div>
+            <div class="quote-note">ئاخبارات ۋە ئىستراتېگىيە تەتقىقاتىنىڭ يادرولۇق پىرىنسىپىنى قىسقا ۋە كەسكىن ئىپادىلىگەن جۈملە.</div>
+          </div>
+      </div>
+    </section>
+
+    <!-- 9. مۇھىم 3 ئىبرەت -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">05. ماقالىدىن ئېلىنىدىغان 3 مۇھىم ئىبرەت</h2>
+        <span class="section-sub">تارىخىي ۋە ئەمەلىي ساۋاقلار</span>
+      </div>
+      <div class="cards-grid">
+
+          <div class="grid-card">
+            <div class="card-kicker">ئىبرەت 01</div>
+            <h3 class="card-title">بىر تەرەپلىمە باياناتقا تايانماسلىق</h3>
+            <p class="article-p">قوراللىق ياكى سىياسىي تەشكىلاتلار ئۆز تەسىرىنى چوڭ كۆرسىتىش ئۈچۈن ھۇجۇم نىشانىنىڭ سالاھىيىتىنى يۇقىرى كۆتۈرۈپ ئېلان قىلىشى ياكى ئوخشاش ۋاقىتتىكى ۋەقەلەرنى ئارىلاشتۇرۇۋېتىشى مۇمكىن؛ شۇڭا مۇستەقىل دەلىللەش كەم بولسا بولمايدۇ.</p>
+          </div>
+
+          <div class="grid-card">
+            <div class="card-kicker">ئىبرەت 02</div>
+            <h3 class="card-title">تەشكىلات ناملىرىنىڭ ئارقىسىدىكى ھەقىقىي كۈچنى تونۇش</h3>
+            <p class="article-p">يېڭىدىن ئېلان قىلىنغان ئىتتىپاقلار (مەسىلەن IMP) نىڭ سىرتقى نامى يېڭى بولسىمۇ، ئۇنىڭ ئەمەلىي ھەرىكەتلەندۈرگۈچ كۈچى يەنىلا «ھافىز گۈل باھادۇر گۇرۇھى» غا ئوخشاش چوڭقۇر يىلتىز تارتقان يەرلىك كۈچلەر بولىدۇ.</p>
+          </div>
+
+          <div class="grid-card">
+            <div class="card-kicker">ئىبرەت 03</div>
+            <h3 class="card-title">ھەربىي ھەرىكەتلەرنىڭ ئۆچ ئېلىش زەنجىرى</h3>
+            <p class="article-p">بەننۇدىكى ھۇجۇملارنىڭ 13-ئۆكتەبىردە مۇھىب خاننىڭ ئۆلتۈرۈلۈشىدىن كېيىن ئارقا-ئارقىدىن يۈز بېرىشى، مەيداندىكى ھەربىي ھەرىكەتلەرنىڭ تەشكىلات مەۋجۇتلۇقىنى ئىسپاتلاش ۋە جاۋاب قايتۇرۇش مەنتىقىسى بىلەن ماڭىدىغانلىقىنى كۆرسىتىدۇ.</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- 10. تەنقىدىي تەپەككۇر نۇقتىسىدىن 3 نۇقتا -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">06. تەنقىدىي تەپەككۇر نۇقتىسىدىن 3 مۇھىم تەھلىل</h2>
+        <span class="section-sub">چوڭقۇر مۇلاھىزە ۋە باھالاش</span>
+      </div>
+      <div class="cards-grid">
+
+          <div class="grid-card">
+            <div class="card-kicker">تەنقىدىي نۇقتا 01</div>
+            <h3 class="card-title">يەرلىك مەنبەلەرنىڭمۇ مۇتلەق بىتەرەپ بولماسلىق ئېھتىماللىقى</h3>
+            <p class="article-p">ماقالىدە تەشكىلاتنىڭ باياناتى «Dawn» گېزىتى ۋە يەرلىك مەنبەلەر ئارقىلىق تۈزىتىلگەن؛ ئەمما توقۇنۇش رايونلىرىدا ھۆكۈمەت تەرەپ مەنبەلىرىمۇ زىياننى كىچىكلىتىپ كۆرسىتىش ياكى نىشاننىڭ مۇھىملىق دەرىجىسىنى تۆۋەنلىتىپ خەۋەر بېرىش خاھىشىغا ئىگە بولۇشى مۇمكىن.</p>
+          </div>
+
+          <div class="grid-card">
+            <div class="card-kicker">تەنقىدىي نۇقتا 02</div>
+            <h3 class="card-title">ئىتتىپاقنىڭ ئۇزاق مۇددەتلىك مۇقىملىقىغا بولغان گۇمان</h3>
+            <p class="article-p">«پاكىستان مۇجاھىدلار ئىتتىپاقى» ئۈچ تەشكىلاتنىڭ بىرلىشىشىدىن قۇرۇلغان بولسىمۇ، ماقالىدە «لەشكىرى ئىسلام» بىلەن «ئىسلامىي ئىنقىلاب ھەرىكىتى» نىڭ بۇ ئىتتىپاقتىكى ئەمەلىي ھەربىي تۆھپىسى ۋە ھوقۇق تەقسىماتى يېتەرلىك شەرھلەنمىگەن.</p>
+          </div>
+
+          <div class="grid-card">
+            <div class="card-kicker">تەنقىدىي نۇقتا 03</div>
+            <h3 class="card-title">تاشقى ۋە رايونلۇق گېئوسىياسىي ئامىللارنىڭ كەملىكى</h3>
+            <p class="article-p">ماقالە پەقەت ۋەزىرىستان ۋە بەننۇدىكى يەرلىك مەيدان ۋەزىيىتى بىلەن چەكلەنگەن بولۇپ، ئافغانىستان تالىبان ھۆكۈمىتى بىلەن ئىسلامئاباد ئوتتۇرىسىدىكى سىياسىي سۈركىلىشنىڭ بۇ ئىتتىپاققا كۆرسىتىۋاتقان تەسىرى تىلغا ئېلىنمىغان.</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- 11. مۇناسىۋەتلىك 3 مۇھىم كىتاب تەۋسىيەسى -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">07. ماقالە بىلەن مۇناسىۋەتلىك 3 مۇھىم كىتاب تەۋسىيەسى</h2>
+        <span class="section-sub">كېڭەيتىپ ئوقۇش ئۈچۈن تاللانغان ئەسەرلەر</span>
+      </div>
+      <div class="cards-grid">
+
+          <div class="grid-card">
+            <div class="card-kicker">تەۋسىيە كىتاب 01 · ھەسەن ئابباس (Hassan Abbas)</div>
+            <h3 class="card-title">پاكىستان تالىبانلىرى: قەبىلە، دىن ۋە دۆلەت (The Talbot Phenomenon / The Tehrik-i-Taliban Pakistan)</h3>
+            <p class="article-p">ۋەزىرىستان ۋە پاختۇن قەبىلىلەر رايونىدىكى قوراللىق گۇرۇھلارنىڭ تارىخىي شەكىللىنىشى، ھافىز گۈل باھادۇر گۇرۇھى ۋە مەھسۇد قەبىلىسى ئوتتۇرىسىدىكى مۇرەككەپ مۇناسىۋەتنى چۈشىنىشتە مۇھىم مەنبە.</p>
+          </div>
+
+          <div class="grid-card">
+            <div class="card-kicker">تەۋسىيە كىتاب 02 · ئانتونىيو گىئۇستوززى (Antonio Giustozzi)</div>
+            <h3 class="card-title">ئانتونىيو گىئۇستوززىنىڭ خوراسان ۋە پاكىستاندىكى قوراللىق ھەرىكەتلەر تەتقىقاتى (The Taliban at War)</h3>
+            <p class="article-p">قوراللىق تەشكىلاتلارنىڭ قانداق قىلىپ مەركىزىي قوماندانلىققا بويسۇنمايمۇ مەيداندا بىرلەشمە تور شەكىللەندۈرەلەيدىغانلىقىنى ۋە ئىچكى بايلىق تالىشىش قانۇنىيىتىنى چوڭقۇر تەھلىل قىلغان.</p>
+          </div>
+
+          <div class="grid-card">
+            <div class="card-kicker">تەۋسىيە كىتاب 03 · مايكېل باززېل (Michael Bazzell)</div>
+            <h3 class="card-title">ئوچۇق مەنبەلىك ئىستىخبارات تېخنىكىسى (Open Source Intelligence Techniques)</h3>
+            <p class="article-p">ماقالىدە قوللىنىلغىنىدەك، تەشكىلات باياناتلىرى، يەرلىك گېزىتلەر ۋە ئىجتىمائىي تاراتقۇ ئۇچۇرلىرىنى ئۆزئارا سېلىشتۇرۇپ ھەقىقەتنى ئېنىقلاپ چىقىشنىڭ ئەمەلىي ئۇسۇللىرىنى ئۆگىتىدۇ.</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- 12. مۇھىم جايلىرىنىڭ سىخېمىسى -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">08. ماقالىنىڭ لوگىكىلىق قۇرۇلما سىخېمىسى: پاكىستان مۇجاھىدلار ئىتتىپاقى (IMP) نىڭ قۇرۇلمىسى ۋە 2026-يىلى ئۆكتەبىر مەيدان ھەرىكىتى سىخېمىسى</h2>
+        <span class="section-sub">مۇھىم نۇقتىلارنىڭ باغلىنىش تەرتىپى</span>
+      </div>
+      <div class="diagram-flow">
+
+          <div class="diagram-node">
+            <div class="diagram-step-header">
+              <span class="step-badge">باسقۇچ 01</span>
+              <span class="step-cat">تەشكىلىي قۇرۇلما</span>
+            </div>
+            <h4 class="diagram-title">ئىتتىپاقنىڭ قۇرۇلۇشى (2025-يىلى 11-ئاپرېل)</h4>
+            <p class="diagram-desc">ھافىز گۈل باھادۇر گۇرۇھى (ئاساسلىق يېتەكچى كۈچ)، لەشكىرى ئىسلام ۋە پاكىستان ئىسلامىي ئىنقىلاب ھەرىكىتى بىرلىشىپ، «پاكىستان مۇجاھىدلار ئىتتىپاقى» (IMP) نى قۇرغان.</p>
+          </div>
+          <div class="diagram-arrow" aria-hidden="true">↓</div>
+
+          <div class="diagram-node">
+            <div class="diagram-step-header">
+              <span class="step-badge">باسقۇچ 02</span>
+              <span class="step-cat">ئىستراتېگىيەلىك ئورۇن</span>
+            </div>
+            <h4 class="diagram-title">پاكىستان تالىبانلىرى (TTP) بىلەن بولغان مۇناسىۋەت</h4>
+            <p class="diagram-desc">تەشكىلىي جەھەتتىن نۇر ۋەلى مەھسۇدقا بېقىنمايدۇ ۋە بەزى رايونلاردا رىقابەتلىشىدۇ؛ ئەمما ئىدىيەۋى ۋە مەيدان تورى جەھەتتە ئۆزئارا گىرەلەشكەن.</p>
+          </div>
+          <div class="diagram-arrow" aria-hidden="true">↓</div>
+
+          <div class="diagram-node">
+            <div class="diagram-step-header">
+              <span class="step-badge">باسقۇچ 03</span>
+              <span class="step-cat">ھەربىي تىركىشىش</span>
+            </div>
+            <h4 class="diagram-title">مەيداندىكى ئۆچ ئېلىش زەنجىرى (13–15-ئۆكتەبىر)</h4>
+            <p class="diagram-desc">پاكىستان قىسىملىرى IMP قوماندانى مۇھىب خاننى (سەمىن) ئۆلتۈرگەندىن ئىككى كۈن كېيىن، ئىتتىپاق ساقچى ئالاھىدە شۆبە مەسئۇلى رەقىب خاننى ئۆلتۈرۈپ جاۋاب قايتۇرغان.</p>
+          </div>
+          <div class="diagram-arrow" aria-hidden="true">↓</div>
+
+          <div class="diagram-node">
+            <div class="diagram-step-header">
+              <span class="step-badge">باسقۇچ 04</span>
+              <span class="step-cat">پاكىت سېلىشتۇرمىسى</span>
+            </div>
+            <h4 class="diagram-title">خىدىرخېل ۋە بەننۇ ھۇجۇملىرى ھەمدە پاكىت تەكشۈرۈش (29–30-ئۆكتەبىر)</h4>
+            <p class="diagram-desc">تەشكىلات زىيائۇللاھنى CTD مەسئۇلى دەپ ئېلان قىلغان بولسىمۇ، يەرلىك «Dawn» گېزىتى ئۇنىڭ ساقچى باشلىقى ئىكەنلىكىنى، CTD شوپۇرى سادىق زاماننىڭ بولسا باشقا جايدا ئۆلتۈرۈلگەنلىكىنى دەلىللىگەن.</p>
+          </div>
+          
+      </div>
+    </section>
+
+    <footer class="footer">
+      ئېرپان تەرجىمە قورالى (Erpan Translation Skill) تەرىپىدىن تەييارلاندى · UKIJ Tuz يېزىق ئۆلچىمى
+    </footer>
+  </main>
+
+  <script>
+    function toggleTheme() {
+      var html = document.documentElement;
+      var current = html.getAttribute('data-theme') || 'light';
+      var next = current === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', next);
+      var label = document.getElementById('themeLabel');
+      if (label) {
+        label.textContent = next === 'light' ? 'كېچىلىك ھالەت (Dark)' : 'كۈندۈزلۈك ھالەت (Light)';
+      }
+      try {
+        localStorage.setItem('erpan-theme', next);
+      } catch (e) {}
+    }
+
+    (function initTheme() {
+      try {
+        var saved = localStorage.getItem('erpan-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+          var label = document.getElementById('themeLabel');
+          if (label) {
+            label.textContent = saved === 'light' ? 'كېچىلىك ھالەت (Dark)' : 'كۈندۈزلۈك ھالەت (Light)';
+          }
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
